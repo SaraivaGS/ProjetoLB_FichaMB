@@ -1,0 +1,36 @@
+
+=== PERSONAGEM ===
+Atributos: [15, 13, 9, 11]
+Arma: Besta
+Armadura: Nada
+Itens: [Um burro, Tochas, Pergaminho sagrado]
+Traços Terriveis: Preocupado
+Maus Habitos: Incapaz de ir direto ao ponto
+Corpo Quebrado: Emaranhado de longos cabelos, pelo menos uma barata mora neles
+
+=== PERSONAGEM ===
+Atributos: [10, 10, 9, 15]
+Arma: Femur
+Armadura: Nada
+Itens: [Nada, Corda, Elixir de vida]
+Traços Terriveis: null
+Maus Habitos: null
+Corpo Quebrado: null
+
+=== PERSONAGEM ===
+Atributos: [8, 9, 8, 11]
+Arma: Femur
+Armadura: Nada
+Itens: [Nada, Corda, Elixir de vida]
+Traços Terriveis: null
+Maus Habitos: null
+Corpo Quebrado: null
+
+=== PERSONAGEM ===
+Atributos: [8, 9, 8, 11]
+Arma: Arco
+Armadura: Nada
+Itens: [Saco, Armadilha de urso, Escudo]
+Traços Terriveis: Farsante
+Maus Habitos: Piromaníaco
+Corpo Quebrado: Emaranhado de longos cabelos, pelo menos uma barata mora neles
