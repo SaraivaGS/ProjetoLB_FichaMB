@@ -101,9 +101,9 @@ public class Tela implements CriadorPersonagem{
         tracoTxt.setEditable(false);
         tracoTxt.setOpaque(false);
         tracoTxt.setBorder(null);
-        tracoTxt.setBounds(5, 270, 230, 60);
+        tracoTxt.setBounds(5, 305, 250, 100);
         tracoTxt.setForeground(new Color(255, 0, 127));
-        tracoTxt.setFont(minhaFonte3);
+        tracoTxt.setFont(minhaFonte);
 
         JTextArea habitoTxt = new JTextArea();
         habitoTxt.setLineWrap(true);
@@ -111,9 +111,9 @@ public class Tela implements CriadorPersonagem{
         habitoTxt.setEditable(false);
         habitoTxt.setOpaque(false);
         habitoTxt.setBorder(null);
-        habitoTxt.setBounds(5, 120, 230, 50);
+        habitoTxt.setBounds(5, 65, 320, 100);
         habitoTxt.setForeground(new Color(255, 0, 127));
-        habitoTxt.setFont(minhaFonte3);
+        habitoTxt.setFont(minhaFonte2);
 
         JTextArea xRay = new JTextArea();
         xRay.setLineWrap(true);
@@ -121,9 +121,9 @@ public class Tela implements CriadorPersonagem{
         xRay.setEditable(false);
         xRay.setOpaque(false);
         xRay.setBorder(null);
-        xRay.setBounds(5, 190, 200, 40);
+        xRay.setBounds(5, 190, 300, 100);
         xRay.setForeground(new Color(255, 0, 127));
-        xRay.setFont(minhaFonte3);
+        xRay.setFont(minhaFonte2);
 
 
 
@@ -132,28 +132,28 @@ public class Tela implements CriadorPersonagem{
         //Texto dos botões ja rolados
         JLabel armaTxt = new JLabel(); //ok
         armaTxt.setForeground(new Color(255, 0, 127));
-        armaTxt.setBounds(60, 440, 200, 25);
-        armaTxt.setFont(minhaFonte2);
+        armaTxt.setBounds(180, 465, 200, 25);
+        armaTxt.setFont(minhaFonte3);
 
         JLabel item1Txt = new JLabel();
         item1Txt.setForeground(new Color(255, 0, 127));
-        item1Txt.setBounds(60, 470, 200, 25);
-        item1Txt.setFont(minhaFonte2);
+        item1Txt.setBounds(5, 465, 200, 25);
+        item1Txt.setFont(minhaFonte3);
 
         JLabel armaduraTxt = new JLabel(); //ok
         armaduraTxt.setForeground(new Color(255, 0, 127));
-        armaduraTxt.setBounds(60, 410, 200, 25);
-        armaduraTxt.setFont(minhaFonte2);
+        armaduraTxt.setBounds(180, 515, 200, 25);
+        armaduraTxt.setFont(minhaFonte3);
 
         JLabel item2Txt = new JLabel(); //ok
         item2Txt.setForeground(new Color(255, 0, 127));
-        item2Txt.setBounds(60, 500, 200, 25);
-        item2Txt.setFont(minhaFonte2);
+        item2Txt.setBounds(5, 515, 200, 25);
+        item2Txt.setFont(minhaFonte3);
 
         JLabel item3Txt = new JLabel(); //ok
         item3Txt.setForeground(new Color(255, 0, 127));
-        item3Txt.setBounds(60, 530, 200, 25);
-        item3Txt.setFont(minhaFonte2);
+        item3Txt.setBounds(5, 570, 200, 25);
+        item3Txt.setFont(minhaFonte3);
 
 
 
@@ -165,7 +165,7 @@ public class Tela implements CriadorPersonagem{
 
         // Botao armadura
         botaoArmadura = new JButton("ARMADURA");
-        botaoArmadura.setBounds(60, 410, 110, 25);
+        botaoArmadura.setBounds(180, 515, 110, 25);
         botaoArmadura.addActionListener(new ActionListener() {
             @Override
             public void actionPerformed(ActionEvent e) {
@@ -179,7 +179,7 @@ public class Tela implements CriadorPersonagem{
 
         // Botao arma
         JButton botaoArma = new JButton("ARMA");
-        botaoArma.setBounds(60, 440, 100, 25);
+        botaoArma.setBounds(180, 465, 100, 25);
         botaoArma.addActionListener(new ActionListener() {
             @Override
             public void actionPerformed(ActionEvent e) {
@@ -194,7 +194,7 @@ public class Tela implements CriadorPersonagem{
 
         // Botao Item 1d6
         JButton botaoItemD6 = new JButton("ITEM");
-        botaoItemD6.setBounds(60, 470, 100, 25);
+        botaoItemD6.setBounds(5, 465, 100, 25);
         botaoItemD6.addActionListener(new ActionListener() {
             @Override
             public void actionPerformed(ActionEvent e) {
@@ -207,7 +207,7 @@ public class Tela implements CriadorPersonagem{
 
         // Botao Item d12 - 1
         JButton botaoItemD12_1 = new JButton("ITEM 2");
-        botaoItemD12_1.setBounds(60, 500, 100, 25);
+        botaoItemD12_1.setBounds(5, 515, 100, 25);
         botaoItemD12_1.addActionListener(new ActionListener() {
             @Override
             public void actionPerformed(ActionEvent e) {
@@ -221,7 +221,7 @@ public class Tela implements CriadorPersonagem{
 
         // Botao Item d12 - 2
         JButton botaoItemD12_2 = new JButton("ITEM 3");
-        botaoItemD12_2.setBounds(60, 530, 100, 25);
+        botaoItemD12_2.setBounds(5, 570, 100, 25);
         botaoItemD12_2.addActionListener(new ActionListener() {
             @Override
             public void actionPerformed(ActionEvent e) {
@@ -234,7 +234,7 @@ public class Tela implements CriadorPersonagem{
 
         // Botao Maus Habitos
         JButton botaoMausHabitos = new JButton("Maus Habitos");
-        botaoMausHabitos.setBounds(30, 120, 140, 25);
+        botaoMausHabitos.setBounds(30, 100, 140, 25);
         botaoMausHabitos.addActionListener(new ActionListener() {
             @Override
             public void actionPerformed(ActionEvent e) {
@@ -248,7 +248,7 @@ public class Tela implements CriadorPersonagem{
 
         // Botao Corpo Quebrado
         JButton botaoCorpoQuebrado = new JButton("Corpo quebrado");
-        botaoCorpoQuebrado.setBounds(30, 190, 140, 25);
+        botaoCorpoQuebrado.setBounds(30, 215, 140, 25);
         botaoCorpoQuebrado.addActionListener(new ActionListener() {
             @Override
             public void actionPerformed(ActionEvent e) {
@@ -261,7 +261,7 @@ public class Tela implements CriadorPersonagem{
 
         // Botao Tracos Terriveis
         JButton botaoTraçoTerriveis = new JButton("Traços Terriveis");
-        botaoTraçoTerriveis.setBounds(30, 260, 140, 25);
+        botaoTraçoTerriveis.setBounds(30, 315, 140, 25);
         botaoTraçoTerriveis.addActionListener(new ActionListener() {
             @Override
             public void actionPerformed(ActionEvent e) {
