@@ -22,7 +22,7 @@ public class Tela implements CriadorPersonagem{
    //uma fonte ae temporaria (test)
     Font minhaFonte = new Font("Monospaced", Font.BOLD, 24);
     Font minhaFonte2 = new Font("Monospaced", Font.BOLD, 18);
-    Font minhaFonteBotao = new Font("Monospaced", Font.BOLD, 12);
+    Font minhaFonte3 = new Font("Monospaced", Font.BOLD, 12);
 
 
 
@@ -96,12 +96,42 @@ public class Tela implements CriadorPersonagem{
         janelaMain.setResizable(false);
         janelaMain.setLocationRelativeTo(null);
 
-        //Texto dos botões ja rolados
-        JLabel habitosTxt = new JLabel();
-        habitosTxt.setForeground(new Color(255, 0, 127));
-        habitosTxt.setBounds(30, 120, 200, 25);
-        habitosTxt.setFont(minhaFonteBotao);
+//areas do texto de descrição do personagem
+        JTextArea tracoTxt = new JTextArea();
+        tracoTxt.setLineWrap(true);
+        tracoTxt.setWrapStyleWord(true);
+        tracoTxt.setEditable(false);
+        tracoTxt.setOpaque(false);
+        tracoTxt.setBorder(null);
+        tracoTxt.setBounds(5, 270, 230, 60);
+        tracoTxt.setForeground(new Color(255, 0, 127));
+        tracoTxt.setFont(minhaFonte3);
 
+        JTextArea habitoTxt = new JTextArea();
+        habitoTxt.setLineWrap(true);
+        habitoTxt.setWrapStyleWord(true);
+        habitoTxt.setEditable(false);
+        habitoTxt.setOpaque(false);
+        habitoTxt.setBorder(null);
+        habitoTxt.setBounds(5, 120, 230, 50);
+        habitoTxt.setForeground(new Color(255, 0, 127));
+        habitoTxt.setFont(minhaFonte3);
+
+        JTextArea xRay = new JTextArea();
+        xRay.setLineWrap(true);
+        xRay.setWrapStyleWord(true);
+        xRay.setEditable(false);
+        xRay.setOpaque(false);
+        xRay.setBorder(null);
+        xRay.setBounds(5, 190, 200, 40);
+        xRay.setForeground(new Color(255, 0, 127));
+        xRay.setFont(minhaFonte3);
+
+
+
+
+
+        //Texto dos botões ja rolados
         JLabel armaTxt = new JLabel(); //ok
         armaTxt.setForeground(new Color(255, 0, 127));
         armaTxt.setBounds(60, 440, 200, 25);
@@ -213,7 +243,7 @@ public class Tela implements CriadorPersonagem{
                 dado.rolarMausHabitos();
                 pega.MausHabitos();
                 botaoMausHabitos.setVisible(false);
-                habitosTxt.setText(pega.MausHabitos());
+                habitoTxt.setText(pega.MausHabitos());
 
             }
         });
@@ -227,6 +257,7 @@ public class Tela implements CriadorPersonagem{
                 dado.rolarCorpoQuebrado();
                 pega.CorpoQuebrado();
                 botaoCorpoQuebrado.setVisible(false);
+                xRay.setText(pega.CorpoQuebrado());
             }
         });
 
@@ -239,6 +270,7 @@ public class Tela implements CriadorPersonagem{
                 dado.rolarTraçosTerriveis();
                 pega.TraçosTerriveis();
                 botaoTraçoTerriveis.setVisible(false);
+                tracoTxt.setText(pega.TraçosTerriveis());
             }
         });
 
@@ -443,6 +475,11 @@ public class Tela implements CriadorPersonagem{
         janelaMain.add(item1Txt);
         janelaMain.add(item2Txt);
         janelaMain.add(item3Txt);
+
+        //texto da descrição de personagem
+        janelaMain.add(tracoTxt);
+        janelaMain.add(habitoTxt);
+        janelaMain.add(xRay);
 
 
 
