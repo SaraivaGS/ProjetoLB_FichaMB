@@ -8,7 +8,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.stream.Stream;
 
-public class Tela {
+public class Tela implements CriadorPersonagem{
     private PegaLa pega;
     private Listas listas;
     private Dado dado;
@@ -22,6 +22,8 @@ public class Tela {
    //uma fonte ae temporaria (test)
     Font minhaFonte = new Font("Monospaced", Font.BOLD, 24);
     Font minhaFonte2 = new Font("Monospaced", Font.BOLD, 18);
+    Font minhaFonteBotao = new Font("Monospaced", Font.BOLD, 12);
+
 
 
     // ComboBoxes dos atributos
@@ -53,7 +55,7 @@ public class Tela {
 
 
     // Valida se o jogador escolheu valores diferentes para cada atributo
-    private void validarDistribuicao() throws AtributoRepitidoException {
+    public void validarDistribuicao() throws AtributoRepitidoException {
         Integer f = (Integer) comboForca.getSelectedItem();
         Integer a = (Integer) comboAgilidade.getSelectedItem();
         Integer p = (Integer) comboPresenca.getSelectedItem();
@@ -85,7 +87,6 @@ public class Tela {
     }
 
 
-
     private void inicializarComponentes() {
         // Configuração da Janela
         janelaMain = new JFrame("Mork Borg criador");
@@ -99,6 +100,7 @@ public class Tela {
         ImageIcon imagem = new ImageIcon("fundoV2.jpeg");
         JLabel fundo = new JLabel(imagem);
         fundo.setBounds(0, 0, 800, 650);
+
 
         // Botao armadura
         botaoArmadura = new JButton("ARMADURA");
@@ -121,6 +123,7 @@ public class Tela {
                 dado.rolarArma();
                 pega.ArmaRolada();
                 botaoArma.setVisible(false);
+
             }
         });
 
@@ -145,6 +148,10 @@ public class Tela {
                 dado.rolarItemd12();
                 pega.ItemD12_1();
                 botaoItemD12_1.setVisible(false);
+                JLabel item1Txt = new JLabel(pega.ItemD12_1());
+                item1Txt.setBounds(60, 500, 200, 60);
+                item1Txt.setForeground(new Color(255, 105, 180));
+                item1Txt.setFont(minhaFonte2);
             }
         });
 
@@ -162,7 +169,7 @@ public class Tela {
 
         // Botao Maus Habitos
         JButton botaoMausHabitos = new JButton("Maus Habitos");
-        botaoMausHabitos.setBounds(40, 140, 140, 25);
+        botaoMausHabitos.setBounds(30, 120, 140, 25);
         botaoMausHabitos.addActionListener(new ActionListener() {
             @Override
             public void actionPerformed(ActionEvent e) {
@@ -174,7 +181,7 @@ public class Tela {
 
         // Botao Corpo Quebrado
         JButton botaoCorpoQuebrado = new JButton("Corpo quebrado");
-        botaoCorpoQuebrado.setBounds(40, 210, 140, 25);
+        botaoCorpoQuebrado.setBounds(30, 190, 140, 25);
         botaoCorpoQuebrado.addActionListener(new ActionListener() {
             @Override
             public void actionPerformed(ActionEvent e) {
@@ -185,10 +192,8 @@ public class Tela {
         });
 
         // Botao Tracos Terriveis
-        botaoConfirmar = new JButton("CONFIRMAR!!");
-        botaoConfirmar.setBounds(525, 555, 120, 40);
         JButton botaoTraçoTerriveis = new JButton("Traços Terriveis");
-        botaoTraçoTerriveis.setBounds(40, 280, 140, 25);
+        botaoTraçoTerriveis.setBounds(30, 260, 140, 25);
         botaoTraçoTerriveis.addActionListener(new ActionListener() {
             @Override
             public void actionPerformed(ActionEvent e) {
@@ -197,6 +202,36 @@ public class Tela {
                 botaoTraçoTerriveis.setVisible(false);
             }
         });
+
+        //labels de item, traço e os carai
+        JLabel armaTxt = new JLabel(pega.ArmaRolada());
+        armaTxt.setBounds(60, 440, 200, 25);
+        armaTxt.setForeground(new Color(255, 105, 180));
+        armaTxt.setFont(minhaFonte2);
+
+        JLabel armaduraTxt = new JLabel(pega.ArmaduraRolada());
+        armaduraTxt.setBounds(60, 410, 200, 25);
+        armaduraTxt.setForeground(new Color(255, 105, 180));
+        armaduraTxt.setFont(minhaFonte2);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        botaoConfirmar = new JButton("CONFIRMAR!!");
+        botaoConfirmar.setBounds(525, 555, 120, 40);
+
 //botao confirma e salva em txt
         botaoConfirmar.addActionListener(new ActionListener() {
             @Override
@@ -218,7 +253,8 @@ public class Tela {
                     p.setCorpoQuebrado(pega.getCorpoQuebrado());
                     p.setTracosTerriveis(pega.getTracosTerriveis());
 
-                    // pegar coisas já roladas (hmmmmmmmmmmmmmmmmmmmmmmm)
+                    // pegar coisas já roladas
+                    // (hmmmmmmmmmmmmmmmmmmmmmmm)
                     p.setArma(pega.ArmaRolada());
                     p.setArmadura(pega.ArmaduraRolada());
 
@@ -228,6 +264,7 @@ public class Tela {
                     p.addItem(pega.ItemD12_2());
 
                     //  salvar quem mexer é gay
+                     //vije
                     SalvadorPersonagem salvador = new SalvadorPersonagem();
                     salvador.salvar(p);
 
@@ -302,11 +339,10 @@ public class Tela {
         labelResultadoVida.setBounds(365, 50, 200, 25);
         labelResultadoVida.setForeground(Color.white);
         labelResultadoVida.setFont(minhaFonte2);
-
-
-
         labelResultadoPoderes = new JLabel("Poderes: -");
         labelResultadoPoderes.setBounds(300, 228, 130, 25);
+
+
 
         // ComboBoxes (começam vazios e desabilitados)
         comboForca = new JComboBox<>();
@@ -385,6 +421,10 @@ public class Tela {
         janelaMain.add(comboAgilidade);
         janelaMain.add(comboPresenca);
         janelaMain.add(comboResistencia);
+        janelaMain.add(armaTxt);
+        janelaMain.add(armaduraTxt);
+
+
 
         janelaMain.add(fundo); // fundo no FIM
     }

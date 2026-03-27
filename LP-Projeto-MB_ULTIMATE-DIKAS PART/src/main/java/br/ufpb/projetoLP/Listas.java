@@ -37,19 +37,4 @@ public class Listas {
             "Incapaz de ir direto ao ponto","Seu melhor amigo é uma caveira","Você cutuca o nariz tão fundo que sangra","Ri histericamente de suas próprias piadas, que então você explica em detalhes","Um niilista",
             "Irrecuperável comedor de insetos","Responde ao estresse com estética e exibição. Quanto pior a situação mais refinado voce precisa ser","Depósito permanente de catarro na garganta, sempre tosse, funga, cospe e engole","Piromaníaco","Constantemente perde itens importantes e esquece fatos cruciais","AGITADOR DE INTRIGAS INSEGURO. Irá falar","Voce gagueja quando mente",
             "Voce gargalha loucamente nos piores momentos possiveis","Voce asssovia quando tenta se esconder. Voce nega isso","Voce faz joias com os dentes dos mortos");
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 }

@@ -34,3 +34,12 @@ Itens: [Saco, Armadilha de urso, Escudo]
 Traços Terriveis: Farsante
 Maus Habitos: Piromaníaco
 Corpo Quebrado: Emaranhado de longos cabelos, pelo menos uma barata mora neles
+
+=== PERSONAGEM ===
+Atributos: [14, 12, 12, 18]
+Arma: Martelo de guerra
+Armadura: Armadura leve
+Itens: [Saco, Baú de remedio, Corrente pesada]
+Traços Terriveis: Propenso a abusar substancia
+Maus Habitos: Piromaníaco
+Corpo Quebrado: Emaranhado de longos cabelos, pelo menos uma barata mora neles
