@@ -1,5 +1,6 @@
 package br.ufpb.projetoLP;
 import java.util.ArrayList;
+import java.util.Objects;
 
 public class Personagem {
     private String nome;
@@ -62,5 +63,17 @@ public class Personagem {
 
     public ArrayList<String> getItens(){
         return itens;
+    }
+
+    @Override
+    public boolean equals(Object o) {
+        if (o == null || getClass() != o.getClass()) return false;
+        Personagem that = (Personagem) o;
+        return Objects.equals(nome, that.nome);
+    }
+
+    @Override
+    public int hashCode() {
+        return Objects.hashCode(nome);
     }
 }

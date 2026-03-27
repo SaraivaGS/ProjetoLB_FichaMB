@@ -96,21 +96,43 @@ public class Tela implements CriadorPersonagem{
         janelaMain.setResizable(false);
         janelaMain.setLocationRelativeTo(null);
 
+        //Texto dos botões ja rolados
+        JLabel habitosTxt = new JLabel();
+        habitosTxt.setForeground(new Color(255, 0, 127));
+        habitosTxt.setBounds(30, 120, 200, 25);
+        habitosTxt.setFont(minhaFonteBotao);
+
+        JLabel armaTxt = new JLabel(); //ok
+        armaTxt.setForeground(new Color(255, 0, 127));
+        armaTxt.setBounds(60, 440, 200, 25);
+        armaTxt.setFont(minhaFonte2);
+
+        JLabel item1Txt = new JLabel();
+        item1Txt.setForeground(new Color(255, 0, 127));
+        item1Txt.setBounds(60, 470, 200, 25);
+        item1Txt.setFont(minhaFonte2);
+
+        JLabel armaduraTxt = new JLabel(); //ok
+        armaduraTxt.setForeground(new Color(255, 0, 127));
+        armaduraTxt.setBounds(60, 410, 200, 25);
+        armaduraTxt.setFont(minhaFonte2);
+
+        JLabel item2Txt = new JLabel(); //ok
+        item2Txt.setForeground(new Color(255, 0, 127));
+        item2Txt.setBounds(60, 500, 200, 25);
+        item2Txt.setFont(minhaFonte2);
+
+        JLabel item3Txt = new JLabel(); //ok
+        item3Txt.setForeground(new Color(255, 0, 127));
+        item3Txt.setBounds(60, 530, 200, 25);
+        item3Txt.setFont(minhaFonte2);
+
+
+
         // Background
         ImageIcon imagem = new ImageIcon("fundoV2.jpeg");
         JLabel fundo = new JLabel(imagem);
         fundo.setBounds(0, 0, 800, 650);
-
-        //labels de item, traço e os carai
-        JLabel armaTxt = new JLabel();
-        armaTxt.setBounds(60, 440, 200, 25);
-        armaTxt.setForeground(new Color(255, 105, 180));
-        armaTxt.setFont(minhaFonte2);
-
-        JLabel armaduraTxt = new JLabel(pega.ArmaduraRolada());
-        armaduraTxt.setBounds(60, 410, 200, 25);
-        armaduraTxt.setForeground(new Color(255, 105, 180));
-        armaduraTxt.setFont(minhaFonte2);
 
 
         // Botao armadura
@@ -122,7 +144,8 @@ public class Tela implements CriadorPersonagem{
                 dado.rolarArmadura();
                 pega.ArmaduraRolada();
                 botaoArmadura.setVisible(false);
-                armaTxt.setText(pega.ArmaduraRolada());
+                armaduraTxt.setText(pega.ArmaduraRolada());
+
             }
         });
 
@@ -135,6 +158,7 @@ public class Tela implements CriadorPersonagem{
                 dado.rolarArma();
                 pega.ArmaRolada();
                 botaoArma.setVisible(false);
+                armaTxt.setText(pega.ArmaRolada());
 
 
             }
@@ -149,6 +173,7 @@ public class Tela implements CriadorPersonagem{
                 dado.rolarItemd6();
                 pega.ItemD6();
                 botaoItemD6.setVisible(false);
+                item1Txt.setText(pega.ItemD6());
             }
         });
 
@@ -161,6 +186,7 @@ public class Tela implements CriadorPersonagem{
                 dado.rolarItemd12();
                 pega.ItemD12_1();
                 botaoItemD12_1.setVisible(false);
+                item2Txt.setText(pega.ItemD12_1());
 
             }
         });
@@ -174,6 +200,7 @@ public class Tela implements CriadorPersonagem{
                 dado.rolarItemd12();
                 pega.ItemD12_2();
                 botaoItemD12_2.setVisible(false);
+                item3Txt.setText(pega.ItemD12_2());
             }
         });
 
@@ -186,6 +213,8 @@ public class Tela implements CriadorPersonagem{
                 dado.rolarMausHabitos();
                 pega.MausHabitos();
                 botaoMausHabitos.setVisible(false);
+                habitosTxt.setText(pega.MausHabitos());
+
             }
         });
 
@@ -213,10 +242,8 @@ public class Tela implements CriadorPersonagem{
             }
         });
 
-
-
-        botaoConfirmar = new JButton("CONFIRMAR!!");
-        botaoConfirmar.setBounds(525, 555, 120, 40);
+        botaoConfirmar = new JButton("CONFIRMAR");
+        botaoConfirmar.setBounds(580, 485, 120, 40);
 
 //botao confirma e salva em txt
         botaoConfirmar.addActionListener(new ActionListener() {
@@ -304,21 +331,25 @@ public class Tela implements CriadorPersonagem{
         labelForca.setBounds(550, 300, 80, 25);
         labelForca.setForeground(Color.white);
         labelForca.setFont(minhaFonte);
+        labelForca.setForeground(new Color(255, 255, 0));
 
         labelAgilidade = new JLabel("AGI:");
         labelAgilidade.setBounds(550, 330, 80, 25);
         labelAgilidade.setForeground(Color.white);
         labelAgilidade.setFont(minhaFonte);
+        labelAgilidade.setForeground(new Color(255, 255, 0));
 
         labelPresenca = new JLabel("PRE:");
         labelPresenca.setBounds(550, 360, 80, 25);
         labelPresenca.setForeground(Color.white);
         labelPresenca.setFont(minhaFonte);
+        labelPresenca.setForeground(new Color(255, 255, 0));
 
         labelResistencia = new JLabel("RES:");
         labelResistencia.setBounds(550, 390, 90, 25);
         labelResistencia.setForeground(Color.white);
         labelResistencia.setFont(minhaFonte);
+        labelResistencia.setForeground(new Color(255, 255, 0));
 
         // Labels de resultado
         labelResultadoVida = new JLabel("Vida:-");
@@ -395,8 +426,6 @@ public class Tela implements CriadorPersonagem{
         janelaMain.add(botaoConfirmar);
 
 
-
-// Labels e combos DEPOIS do fundo
         janelaMain.add(labelForca);
         janelaMain.add(labelAgilidade);
         janelaMain.add(labelPresenca);
@@ -407,8 +436,13 @@ public class Tela implements CriadorPersonagem{
         janelaMain.add(comboAgilidade);
         janelaMain.add(comboPresenca);
         janelaMain.add(comboResistencia);
-        janelaMain.add(armaTxt);
+
+//texto dos equipamentos
         janelaMain.add(armaduraTxt);
+        janelaMain.add(armaTxt);
+        janelaMain.add(item1Txt);
+        janelaMain.add(item2Txt);
+        janelaMain.add(item3Txt);
 
 
 
