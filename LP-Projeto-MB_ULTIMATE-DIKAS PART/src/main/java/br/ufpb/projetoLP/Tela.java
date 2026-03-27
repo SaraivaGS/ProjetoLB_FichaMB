@@ -101,6 +101,17 @@ public class Tela implements CriadorPersonagem{
         JLabel fundo = new JLabel(imagem);
         fundo.setBounds(0, 0, 800, 650);
 
+        //labels de item, traço e os carai
+        JLabel armaTxt = new JLabel();
+        armaTxt.setBounds(60, 440, 200, 25);
+        armaTxt.setForeground(new Color(255, 105, 180));
+        armaTxt.setFont(minhaFonte2);
+
+        JLabel armaduraTxt = new JLabel(pega.ArmaduraRolada());
+        armaduraTxt.setBounds(60, 410, 200, 25);
+        armaduraTxt.setForeground(new Color(255, 105, 180));
+        armaduraTxt.setFont(minhaFonte2);
+
 
         // Botao armadura
         botaoArmadura = new JButton("ARMADURA");
@@ -111,6 +122,7 @@ public class Tela implements CriadorPersonagem{
                 dado.rolarArmadura();
                 pega.ArmaduraRolada();
                 botaoArmadura.setVisible(false);
+                armaTxt.setText(pega.ArmaduraRolada());
             }
         });
 
@@ -123,6 +135,7 @@ public class Tela implements CriadorPersonagem{
                 dado.rolarArma();
                 pega.ArmaRolada();
                 botaoArma.setVisible(false);
+
 
             }
         });
@@ -148,10 +161,7 @@ public class Tela implements CriadorPersonagem{
                 dado.rolarItemd12();
                 pega.ItemD12_1();
                 botaoItemD12_1.setVisible(false);
-                JLabel item1Txt = new JLabel(pega.ItemD12_1());
-                item1Txt.setBounds(60, 500, 200, 60);
-                item1Txt.setForeground(new Color(255, 105, 180));
-                item1Txt.setFont(minhaFonte2);
+
             }
         });
 
@@ -202,30 +212,6 @@ public class Tela implements CriadorPersonagem{
                 botaoTraçoTerriveis.setVisible(false);
             }
         });
-
-        //labels de item, traço e os carai
-        JLabel armaTxt = new JLabel(pega.ArmaRolada());
-        armaTxt.setBounds(60, 440, 200, 25);
-        armaTxt.setForeground(new Color(255, 105, 180));
-        armaTxt.setFont(minhaFonte2);
-
-        JLabel armaduraTxt = new JLabel(pega.ArmaduraRolada());
-        armaduraTxt.setBounds(60, 410, 200, 25);
-        armaduraTxt.setForeground(new Color(255, 105, 180));
-        armaduraTxt.setFont(minhaFonte2);
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
