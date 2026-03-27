@@ -5,8 +5,6 @@ import java.awt.*;
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
 import java.util.ArrayList;
-import java.util.List;
-import java.util.stream.Stream;
 
 public class Tela implements CriadorPersonagem{
     private PegaLa pega;
@@ -160,7 +158,7 @@ public class Tela implements CriadorPersonagem{
 
 
         // Background
-        ImageIcon imagem = new ImageIcon("fundoV2.jpeg");
+        ImageIcon imagem = new ImageIcon("fundoV3.png");
         JLabel fundo = new JLabel(imagem);
         fundo.setBounds(0, 0, 800, 650);
 
