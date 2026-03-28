@@ -103,7 +103,7 @@ public class Tela implements CriadorPersonagem{
         tracoTxt.setBorder(null);
         tracoTxt.setBounds(5, 305, 250, 100);
         tracoTxt.setForeground(new Color(255, 0, 127));
-        tracoTxt.setFont(minhaFonte);
+        tracoTxt.setFont(minhaFonte3);
 
         JTextArea habitoTxt = new JTextArea();
         habitoTxt.setLineWrap(true);
@@ -113,7 +113,7 @@ public class Tela implements CriadorPersonagem{
         habitoTxt.setBorder(null);
         habitoTxt.setBounds(5, 65, 320, 100);
         habitoTxt.setForeground(new Color(255, 0, 127));
-        habitoTxt.setFont(minhaFonte2);
+        habitoTxt.setFont(minhaFonte3);
 
         JTextArea xRay = new JTextArea();
         xRay.setLineWrap(true);
@@ -123,7 +123,7 @@ public class Tela implements CriadorPersonagem{
         xRay.setBorder(null);
         xRay.setBounds(5, 190, 300, 100);
         xRay.setForeground(new Color(255, 0, 127));
-        xRay.setFont(minhaFonte2);
+        xRay.setFont(minhaFonte3);
 
 
 
@@ -272,8 +272,8 @@ public class Tela implements CriadorPersonagem{
             }
         });
 
-        botaoConfirmar = new JButton("CONFIRMAR");
-        botaoConfirmar.setBounds(580, 485, 120, 40);
+        botaoConfirmar = new JButton("SALVAR");
+        botaoConfirmar.setBounds(570, 540, 100, 30);
 
 //botao confirma e salva em txt
         botaoConfirmar.addActionListener(new ActionListener() {
@@ -326,7 +326,7 @@ public class Tela implements CriadorPersonagem{
 
         // Botao Habilidade
         JButton botaoHabilidade = new JButton("Girar habilidade");
-        botaoHabilidade.setBounds(520, 73, 150, 40);
+        botaoHabilidade.setBounds(575, 340, 150, 40);
         botaoHabilidade.addActionListener(new ActionListener() {
             @Override
             public void actionPerformed(ActionEvent e) {
@@ -358,25 +358,25 @@ public class Tela implements CriadorPersonagem{
 
         // Labels dos atributos
         labelForca = new JLabel("FOR:");
-        labelForca.setBounds(550, 300, 80, 25);
+        labelForca.setBounds(560, 390, 80, 25);
         labelForca.setForeground(Color.white);
         labelForca.setFont(minhaFonte);
         labelForca.setForeground(new Color(255, 255, 0));
 
         labelAgilidade = new JLabel("AGI:");
-        labelAgilidade.setBounds(550, 330, 80, 25);
+        labelAgilidade.setBounds(560, 420, 80, 25);
         labelAgilidade.setForeground(Color.white);
         labelAgilidade.setFont(minhaFonte);
         labelAgilidade.setForeground(new Color(255, 255, 0));
 
         labelPresenca = new JLabel("PRE:");
-        labelPresenca.setBounds(550, 360, 80, 25);
+        labelPresenca.setBounds(560, 450, 80, 25);
         labelPresenca.setForeground(Color.white);
         labelPresenca.setFont(minhaFonte);
         labelPresenca.setForeground(new Color(255, 255, 0));
 
         labelResistencia = new JLabel("RES:");
-        labelResistencia.setBounds(550, 390, 90, 25);
+        labelResistencia.setBounds(560, 480, 90, 25);
         labelResistencia.setForeground(Color.white);
         labelResistencia.setFont(minhaFonte);
         labelResistencia.setForeground(new Color(255, 255, 0));
@@ -393,17 +393,17 @@ public class Tela implements CriadorPersonagem{
 
         // ComboBoxes (começam vazios e desabilitados)
         comboForca = new JComboBox<>();
-        comboForca.setBounds(610, 300, 80, 25);
+        comboForca.setBounds(620, 390, 80, 25);
         comboForca.setEnabled(false);
 
         comboAgilidade = new JComboBox<>();
-        comboAgilidade.setBounds(610, 330, 80, 25);
+        comboAgilidade.setBounds(620, 420, 80, 25);
         comboAgilidade.setEnabled(false);
 
 
         // ComboBox Presença — calcula Poderes ao selecionar
         comboPresenca = new JComboBox<>();
-        comboPresenca.setBounds(610, 360, 80, 25);
+        comboPresenca.setBounds(620, 450, 80, 25);
         comboPresenca.setEnabled(false);
         comboPresenca.addActionListener(new ActionListener() {
             @Override
@@ -424,7 +424,7 @@ public class Tela implements CriadorPersonagem{
 
         // ComboBox Resistência — calcula Vida ao selecionar
         comboResistencia = new JComboBox<>();
-        comboResistencia.setBounds(610, 390, 80, 25);
+        comboResistencia.setBounds(620, 480, 80, 25);
         comboResistencia.setEnabled(false);
         comboResistencia.addActionListener(new ActionListener() {
             @Override
