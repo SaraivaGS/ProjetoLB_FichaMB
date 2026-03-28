@@ -103,7 +103,7 @@ public class Tela implements CriadorPersonagem{
         tracoTxt.setBorder(null);
         tracoTxt.setBounds(5, 305, 250, 100);
         tracoTxt.setForeground(new Color(255, 0, 127));
-        tracoTxt.setFont(minhaFonte3);
+        tracoTxt.setFont(minhaFonte2);
 
         JTextArea habitoTxt = new JTextArea();
         habitoTxt.setLineWrap(true);
@@ -113,7 +113,7 @@ public class Tela implements CriadorPersonagem{
         habitoTxt.setBorder(null);
         habitoTxt.setBounds(5, 65, 320, 100);
         habitoTxt.setForeground(new Color(255, 0, 127));
-        habitoTxt.setFont(minhaFonte3);
+        habitoTxt.setFont(minhaFonte2);
 
         JTextArea xRay = new JTextArea();
         xRay.setLineWrap(true);
@@ -123,7 +123,7 @@ public class Tela implements CriadorPersonagem{
         xRay.setBorder(null);
         xRay.setBounds(5, 190, 300, 100);
         xRay.setForeground(new Color(255, 0, 127));
-        xRay.setFont(minhaFonte3);
+        xRay.setFont(minhaFonte2);
 
 
 
@@ -383,11 +383,14 @@ public class Tela implements CriadorPersonagem{
 
         // Labels de resultado
         labelResultadoVida = new JLabel("Vida:-");
-        labelResultadoVida.setBounds(365, 50, 200, 25);
+        labelResultadoVida.setBounds(435, 80, 200, 25);
         labelResultadoVida.setForeground(Color.white);
         labelResultadoVida.setFont(minhaFonte2);
+
         labelResultadoPoderes = new JLabel("Poderes: -");
-        labelResultadoPoderes.setBounds(300, 228, 130, 25);
+        labelResultadoPoderes.setBounds(630, 115, 130, 25);
+        labelResultadoPoderes.setForeground(Color.white);
+        labelResultadoPoderes.setFont(minhaFonte3);
 
 
 
