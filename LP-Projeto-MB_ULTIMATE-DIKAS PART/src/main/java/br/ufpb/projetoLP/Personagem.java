@@ -17,6 +17,7 @@ public class Personagem {
         itens = new ArrayList<>();
     }
 
+    public void setNome(String nome) { this.nome = nome; }
 
     public void addAtributo(int valor){
         atributos.add(valor);
@@ -44,6 +45,8 @@ public class Personagem {
     public void addItem(String item){itens.add(item);}
     public String getMausHabitos(){return mausHabitos;
     }
+
+    public String getNome() { return nome; }
 
     public String getCorpoQuebrado(){return corpoQuebrado;}
 

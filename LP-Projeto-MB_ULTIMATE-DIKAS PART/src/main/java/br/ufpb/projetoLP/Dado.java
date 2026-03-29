@@ -11,6 +11,8 @@ public class Dado {
     private int dadoArma;
     private int dadoItemd12;
     private int dadoItemd6;
+    private int rolarPoderes;
+    private int rolarVida;
 
     private Random gerador = new Random();
 
@@ -70,11 +72,13 @@ public class Dado {
 
     //rola 1d4 para calcular os poderes
     public int rolarPoderes (){
-        return gerador.nextInt(1, 5);
+        this.rolarPoderes= gerador.nextInt(1, 5);
+        return rolarPoderes;
     }
     //esse aqui vai ser para vida
     public int rolarVida(){
-        return gerador.nextInt(1, 9);
+        this.rolarVida= gerador.nextInt(1, 9);
+        return rolarVida;
     }
 
     //gets
@@ -88,6 +92,8 @@ public class Dado {
     public int getDadoItemd6(){return this.dadoItemd6;}
     public int getDadoItemd12(){return this.dadoItemd12;}
     public int getDadoHabilidade(){return this.dadoHabilidade;}
+    public int getRolarPoderes(){return this.rolarPoderes;}
+    public int getRolarVida(){return this.rolarVida;}
 
 
 }

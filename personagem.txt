@@ -43,3 +43,63 @@ Itens: [Saco, Baú de remedio, Corrente pesada]
 Traços Terriveis: Propenso a abusar substancia
 Maus Habitos: Piromaníaco
 Corpo Quebrado: Emaranhado de longos cabelos, pelo menos uma barata mora neles
+
+=== PERSONAGEM ===
+Nome: uiiii
+Atributos: [11, 13, 11, 11]
+Arma: Montante
+Armadura: Armadura pesada
+Itens: [Um burro, Lanterna, Cão pequeno, porem cruel]
+Traços Terriveis: Imoral
+Maus Habitos: Você cutuca o nariz tão fundo que sangra
+Corpo Quebrado: assombrosamente lindo, irritantemente limpo
+
+=== PERSONAGEM ===
+Nome: aaaaaaaaaa
+Atributos: [5, 14, 11, 12]
+Arma: Arco
+Armadura: Armadura media
+Itens: [Nada, Lima de metal e gazua, Gancho de escalada]
+Traços Terriveis: Preguiçoso
+Maus Habitos: Constantemente perde itens importantes e esquece fatos cruciais
+Corpo Quebrado: Mãos cobertas de feridas
+
+=== PERSONAGEM ===
+Nome: 
+Atributos: [5, 14, 11, 12]
+Arma: Arco
+Armadura: Armadura media
+Itens: [Nada, Lima de metal e gazua, Gancho de escalada]
+Traços Terriveis: Preguiçoso
+Maus Habitos: Constantemente perde itens importantes e esquece fatos cruciais
+Corpo Quebrado: Mãos cobertas de feridas
+
+=== PERSONAGEM ===
+Nome: 
+Atributos: [5, 14, 11, 12]
+Arma: Arco
+Armadura: Armadura media
+Itens: [Nada, Lima de metal e gazua, Gancho de escalada]
+Traços Terriveis: Preguiçoso
+Maus Habitos: Constantemente perde itens importantes e esquece fatos cruciais
+Corpo Quebrado: Mãos cobertas de feridas
+
+=== PERSONAGEM ===
+Nome: aaaaaaaaa
+Atributos: [7, 15, 11, 7]
+Arma: Arco
+Armadura: Armadura media
+Itens: [Nada, Tira de magnesio, Macaco]
+Traços Terriveis: Problemas com autoridade
+Maus Habitos: AGITADOR DE INTRIGAS INSEGURO. Irá falar
+Corpo Quebrado: Expressão perpetua de maniaco, fazer amigos é dificil
+
+=== PERSONAGEM ===
+Nome: qaaaa
+Atributos: [9, 9, 15, 10]
+Arma: Espada curta
+Armadura: Armadura pesada
+Itens: [Nada, Veneno vermelho, Banha]
+Traços Terriveis: Amargo
+Maus Habitos: Viciado em jogos de azar. Deve apostar todo dia. Se perder, aumente o lance e aposte novamente.
+Corpo Quebrado: Ctaratas lenta, mas certeira, se espalhando em ambos os olhos

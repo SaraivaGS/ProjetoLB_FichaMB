@@ -40,6 +40,9 @@ public class Tela implements CriadorPersonagem{
     private JLabel labelResultadoVida;
     private JLabel labelResultadoPoderes;
 
+    // Label e jtextfield de nome do personagem
+    private JTextField campoNome;
+
 
 
     // Construtor
@@ -127,8 +130,6 @@ public class Tela implements CriadorPersonagem{
 
 
 
-
-
         //Texto dos botões ja rolados
         JLabel armaTxt = new JLabel(); //ok
         armaTxt.setForeground(new Color(255, 0, 127));
@@ -162,6 +163,22 @@ public class Tela implements CriadorPersonagem{
         JLabel fundo = new JLabel(imagem);
         fundo.setBounds(0, 0, 800, 650);
 
+
+        // Campo escrever nome do personagem
+        campoNome = new JTextField();
+        campoNome.setBounds(520, 10, 250, 20);
+        campoNome.setFont(minhaFonte2);
+        campoNome.addActionListener(new ActionListener() {
+            @Override
+            public void actionPerformed(ActionEvent e) {
+                String nomeEscolhido = campoNome.getText();
+                // não ta impedindo de ficar vazio, depois vejo isso
+                if (nomeEscolhido.isEmpty()) {
+                    System.out.println("Você não digitou seu nome");
+                    return;
+                }
+            }
+        });
 
         // Botao armadura
         botaoArmadura = new JButton("ARMADURA");
@@ -285,6 +302,9 @@ public class Tela implements CriadorPersonagem{
 
                     Personagem p = new Personagem();
 
+                    //nome
+                    p.setNome(campoNome.getText());
+
                     //  atributos escolhidos
                     p.addAtributo((int) comboForca.getSelectedItem());
                     p.addAtributo((int) comboAgilidade.getSelectedItem());
@@ -405,6 +425,7 @@ public class Tela implements CriadorPersonagem{
 
 
         // ComboBox Presença — calcula Poderes ao selecionar
+        int poderesRolar = dado.rolarPoderes();
         comboPresenca = new JComboBox<>();
         comboPresenca.setBounds(620, 450, 80, 25);
         comboPresenca.setEnabled(false);
@@ -417,7 +438,7 @@ public class Tela implements CriadorPersonagem{
 
                     int valorPresenca = (int) comboPresenca.getSelectedItem();
                     int mod = calc.calcularModificador(valorPresenca);
-                    int rolagemD4 = dado.rolarPoderes();
+                    int rolagemD4 = dado.getRolarPoderes();
                     int poderes = calcVida.calcularPoderesDiarios(mod, rolagemD4);
 
                     labelResultadoPoderes.setText("Poderes: " + poderes + "  (d4: " + rolagemD4 + ", mod: " + mod + ")");
@@ -426,6 +447,7 @@ public class Tela implements CriadorPersonagem{
         });
 
         // ComboBox Resistência — calcula Vida ao selecionar
+        int vidaRolar= dado.rolarVida();
         comboResistencia = new JComboBox<>();
         comboResistencia.setBounds(620, 480, 80, 25);
         comboResistencia.setEnabled(false);
@@ -438,7 +460,7 @@ public class Tela implements CriadorPersonagem{
 
                     int valorResistencia = (int) comboResistencia.getSelectedItem();
                     int mod = calc.calcularModificador(valorResistencia);
-                    int rolagemD8 = dado.rolarVida();
+                    int rolagemD8 = dado.getRolarVida();
                     int vida = calcVida.calcularPVInicial(mod, rolagemD8);
 
                     labelResultadoVida.setText("Vida:" +vida + "   (d8: " + rolagemD8 + ", mod: " + mod + ")");
@@ -447,6 +469,7 @@ public class Tela implements CriadorPersonagem{
         });
 
         // Botões ANTES do fundo
+        janelaMain.add(campoNome);
         janelaMain.add(botaoArmadura);
         janelaMain.add(botaoArma);
         janelaMain.add(botaoItemD6);
