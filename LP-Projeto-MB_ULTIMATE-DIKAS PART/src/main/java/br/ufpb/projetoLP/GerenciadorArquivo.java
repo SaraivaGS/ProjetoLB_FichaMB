@@ -23,7 +23,7 @@ public class GerenciadorArquivo {
                 if (p != null) {
                     if (linha.startsWith("Nome:")) p.setNome(linha.substring(5).trim());
                     else if (linha.startsWith("Atributos:")) {
-                        // Lógica simples para ler a lista de atributos salva como string
+
                         String nums = linha.substring(10).replaceAll("[\\[\\]]", "");
                         if (!nums.isEmpty()) {
                             for (String s : nums.split(",")) p.addAtributo(Integer.parseInt(s.trim()));

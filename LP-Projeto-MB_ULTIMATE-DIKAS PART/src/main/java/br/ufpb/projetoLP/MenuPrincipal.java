@@ -137,7 +137,7 @@ public class MenuPrincipal {
 
     private void sair() {
         GerenciadorArquivo.salvar(gerenciador);
-        JOptionPane.showMessageDialog(janelaMenu, "Dados salvos com sucesso! Até logo.");
+        JOptionPane.showMessageDialog(janelaMenu, "Dados salvos com sucesso! Até mais");
         janelaMenu.dispose();
         System.exit(0);
     }
