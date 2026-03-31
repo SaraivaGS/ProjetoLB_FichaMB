@@ -154,7 +154,7 @@ public class MenuPrincipal {
     }
 
     public static void main(String[] args) {
-        // pro sistema ficar mais bonito
+        // para organizar o sistema
         try { UIManager.setLookAndFeel(UIManager.getSystemLookAndFeelClassName()); } catch (Exception e) {}
 
         SwingUtilities.invokeLater(() -> new MenuPrincipal());

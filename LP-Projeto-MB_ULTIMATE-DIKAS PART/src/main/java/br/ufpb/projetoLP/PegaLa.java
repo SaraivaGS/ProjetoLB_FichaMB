@@ -61,7 +61,7 @@ public class PegaLa {
 
 
     }
-    // favor não mexer so consegui salvar por causa disso
+    // essencial para salvar
     public String getMausHabitos(){
         return mausHabitos;
     }

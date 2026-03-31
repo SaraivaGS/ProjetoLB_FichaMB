@@ -6,7 +6,7 @@ public class AtributosEMod {
     Dado dado=new Dado();
     int rolagemHabilidade=dado.rolarHabilidade();
 
-    public int calcularModificador(int rolagemHabilidade) {//logica certa, parametros errados
+    public int calcularModificador(int rolagemHabilidade) {
         if (rolagemHabilidade >= 1 && rolagemHabilidade <= 4) return -3;
         if (rolagemHabilidade >= 5 && rolagemHabilidade <= 6) return -2;
         if (rolagemHabilidade >= 7 && rolagemHabilidade <= 8) return -1;

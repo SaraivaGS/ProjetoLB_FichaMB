@@ -21,7 +21,7 @@ public class GerenciadorPersonagem implements CriadorPersonagem{
         throw new PersonagemNaoEncontradoException("Personagem " + nome + " não econtrado :(");
     }
 
-    //removeres
+    //remover
     public boolean remover (String nome) throws PersonagemNaoEncontradoException{
         Personagem p = pesquisar(nome);
         return personagens.remove(p);
@@ -29,11 +29,11 @@ public class GerenciadorPersonagem implements CriadorPersonagem{
     public int totalPersonagens() {
         return personagens.size();
     }
-    //mostrar tudis
+    //mostrar tudo
     public List<Personagem> listarTodos(){
         return new ArrayList<>(personagens);
     }
- //desapareça
+ //apaga todos os personagens
     public void limparTodos(){
         personagens.clear();
     }
