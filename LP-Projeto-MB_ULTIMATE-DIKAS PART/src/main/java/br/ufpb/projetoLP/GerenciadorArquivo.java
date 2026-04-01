@@ -46,7 +46,6 @@ public class GerenciadorArquivo {
     }
 
     public static void salvar(GerenciadorPersonagem gerenciador) {
-        // 'false' no FileWriter faz ele limpar o arquivo e escrever a lista nova do zero
         try (BufferedWriter writer = new BufferedWriter(new FileWriter(ARQUIVO, false))) {
             for (Personagem p : gerenciador.listarTodos()) {
                 writer.write("=== PERSONAGEM ===\n");

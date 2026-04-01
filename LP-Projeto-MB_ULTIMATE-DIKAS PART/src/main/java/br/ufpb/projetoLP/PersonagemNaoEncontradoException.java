@@ -1,6 +1,6 @@
 package br.ufpb.projetoLP;
 
-public class PersonagemNaoEncontradoException extends RuntimeException {
+public class PersonagemNaoEncontradoException extends Exception {
     public PersonagemNaoEncontradoException(String message) {
         super(message);
     }

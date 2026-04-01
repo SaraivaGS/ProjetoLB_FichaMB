@@ -77,7 +77,7 @@ public class Tela implements CriadorPersonagem {
         janelaMain.setResizable(false);
         janelaMain.setLocationRelativeTo(null);
 
-        // Áreas de texto da descrição (Transparentes)
+        // Áreas de texto da descrição
         JTextArea tracoTxt = new JTextArea(); tracoTxt.setBounds(5, 305, 250, 100); tracoTxt.setEditable(false); tracoTxt.setOpaque(false); tracoTxt.setForeground(new Color(255, 0, 127)); tracoTxt.setFont(minhaFonte2); tracoTxt.setLineWrap(true); tracoTxt.setWrapStyleWord(true);
         JTextArea habitoTxt = new JTextArea(); habitoTxt.setBounds(5, 65, 320, 100); habitoTxt.setEditable(false); habitoTxt.setOpaque(false); habitoTxt.setForeground(new Color(255, 0, 127)); habitoTxt.setFont(minhaFonte2); habitoTxt.setLineWrap(true); habitoTxt.setWrapStyleWord(true);
         JTextArea xRay = new JTextArea(); xRay.setBounds(5, 190, 300, 100); xRay.setEditable(false); xRay.setOpaque(false); xRay.setForeground(new Color(255, 0, 127)); xRay.setFont(minhaFonte2); xRay.setLineWrap(true); xRay.setWrapStyleWord(true);
@@ -116,7 +116,7 @@ public class Tela implements CriadorPersonagem {
         JButton botaoTraçoTerriveis = new JButton("Traços Terriveis"); botaoTraçoTerriveis.setBounds(30, 315, 140, 25);
         botaoTraçoTerriveis.addActionListener(e -> { tracoTxt.setText(pega.TraçosTerriveis()); botaoTraçoTerriveis.setVisible(false); });
 
-        // --- Configuração dos Atributos ---
+
         comboForca = new JComboBox<>(); comboForca.setBounds(620, 390, 80, 25); comboForca.setEnabled(false);
         comboAgilidade = new JComboBox<>(); comboAgilidade.setBounds(620, 420, 80, 25); comboAgilidade.setEnabled(false);
         comboPresenca = new JComboBox<>(); comboPresenca.setBounds(620, 450, 80, 25); comboPresenca.setEnabled(false);
@@ -125,13 +125,13 @@ public class Tela implements CriadorPersonagem {
         labelResultadoVida = new JLabel("Vida:-"); labelResultadoVida.setBounds(435, 80, 200, 25); labelResultadoVida.setFont(minhaFonte2); labelResultadoVida.setForeground(Color.WHITE);
         labelResultadoPoderes = new JLabel("Poderes: -"); labelResultadoPoderes.setBounds(630, 115, 130, 25); labelResultadoPoderes.setFont(minhaFonte3); labelResultadoPoderes.setForeground(Color.WHITE);
 
-        // Listener de Presença usando GET para fixar o dado
+
         comboPresenca.addActionListener(e -> {
             if (comboPresenca.getSelectedItem() != null) {
                 AtributosEMod calc = new AtributosEMod();
                 CalculadoraVitalidade calcVida = new CalculadoraVitalidade();
                 int mod = calc.calcularModificador((int) comboPresenca.getSelectedItem());
-                int rolagemD4 = dado.getRolarPoderes(); // USA O VALOR FIXO
+                int rolagemD4 = dado.getRolarPoderes();
                 int poderes = calcVida.calcularPoderesDiarios(mod, rolagemD4);
                 labelResultadoPoderes.setText("Poderes: " + poderes);
             }
@@ -183,7 +183,7 @@ public class Tela implements CriadorPersonagem {
                 p.addAtributo((int) comboPresenca.getSelectedItem());
                 p.addAtributo((int) comboResistencia.getSelectedItem());
 
-                // Pegar os valores que foram gerados ao clicar
+
                 p.setMausHabitos(pega.getMausHabitos());
                 p.setCorpoQuebrado(pega.getCorpoQuebrado());
                 p.setTracosTerriveis(pega.getTracosTerriveis());
@@ -193,9 +193,8 @@ public class Tela implements CriadorPersonagem {
                 p.addItem(item2Txt.getText());
                 p.addItem(item3Txt.getText());
 
-                gerenciador.cadastrar(p); // Salva na memória
-                GerenciadorArquivo.salvar(gerenciador); // Salva no TXT
-
+                gerenciador.cadastrar(p);
+                GerenciadorArquivo.salvar(gerenciador);
                 JOptionPane.showMessageDialog(null, "Personagem salvo com sucesso!");
                 janelaMain.dispose();
 
